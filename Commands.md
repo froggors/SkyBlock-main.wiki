@@ -1,3 +1,5 @@
+# Commands
+
 Here is a list of all of the commands in the Hypixel SkyBlock Remake, their usage, and their descriptions.
 
 * /sbmenu - Opens the SkyBlock Main Menu.
