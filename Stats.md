@@ -1,4 +1,4 @@
-'<div data-view-component="true" class="Layout-main">          <div id="wiki-body" class="gollum-markdown-content">
+<div data-view-component="true" class="Layout-main">          <div id="wiki-body" class="gollum-markdown-content">
               <div class="markdown-body">
                 <p>Stats are values that players / mobs have that affect how well they perform certain actions.</p>
 <h2>
@@ -206,7 +206,6 @@
 <p>Effective Health (EHP) - Effective health is a measurement of Health and Defense combined as one. It is the amount of Health you can lose with 0 Defense. The formula is:
 Health x (Defense ÷ 100 + 1) = Effective Health</p>
 <p>So if a player has 1000 Health and 300&thinsp;Defense, they could take the same amount of damage as a person with 4000 Health and 0 Defense. Effective Health is a good way to compare armor set's health.</p>
-</div>'
-## Admin Commands
-
-/stat
+<h2>Admin Commands</h2>
+<p>/stat</p>
+</div>
