@@ -3,15 +3,15 @@
 <thead>
   <tr>
     <th class="tg-0pky">Reforge Name</th>
-    <th class="tg-0lax">Hp</th>
-    <th class="tg-0lax">Def</th>
-    <th class="tg-0lax">Str</th>
-    <th class="tg-0lax">Speed</th>
-    <th class="tg-0lax">Cc</th>
-    <th class="tg-0lax">Cd</th>
-    <th class="tg-0lax">Mana</th>
-    <th class="tg-0lax">AtkSpeed</th>
-    <th class="tg-0lax">SeaCC</th>
+    <th class="tg-0lax">❤ Hp</th>
+    <th class="tg-0lax">❈ Def</th>
+    <th class="tg-0lax">❁ Str</th>
+    <th class="tg-0lax">✦ Speed</th>
+    <th class="tg-0lax">☣ Cc</th>
+    <th class="tg-0lax">☠ Cd</th>
+    <th class="tg-0lax">✎ Mana</th>
+    <th class="tg-0lax">⚔ AtkSpeed</th>
+    <th class="tg-0lax">∞ SeaCC</th>
   </tr>
 </thead>
 <tbody>
