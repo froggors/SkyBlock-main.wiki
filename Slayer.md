@@ -35,4 +35,4 @@ After you finish killing the boss, you must talk to maddox again to claim your e
 
 ## Admin Commands
 
-/slayer batphone - Give yourself Maddox's batphone.
+* /slayer batphone - Give yourself Maddox's batphone.
