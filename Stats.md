@@ -207,5 +207,5 @@
 Health x (Defense ÷ 100 + 1) = Effective Health</p>
 <p>So if a player has 1000 Health and 300&thinsp;Defense, they could take the same amount of damage as a person with 4000 Health and 0 Defense. Effective Health is a good way to compare armor set's health.</p>
 <h2>Admin Commands</h2>
-<p>/stat - Set's a player's stat. Aliases: setStat, setPlayerStat</p>
+* <p>/stat - Set's a player's stat. Aliases: setStat, setPlayerStat</p>
 </div>
