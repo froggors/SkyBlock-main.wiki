@@ -32,3 +32,7 @@ There are currently 3 bosses in the Game,
 * Call the pups! - At 50% health, it calls its deadly pack of pups.
 
 After you finish killing the boss, you must talk to maddox again to claim your exp! Each slayer has a max LVL of 9 and each LVL gives its own rewards! (Coming soon lol)
+
+## Admin Commands
+
+/slayer batphone - Give yourself Maddox's batphone.
