@@ -12,6 +12,6 @@ Here is the link to the SkyBlock Remake wiki pages:
 * [Skills](https://github.com/froggors/SkyBlock-main/wiki/Skills)
 * [Stats](https://github.com/froggors/SkyBlock-main/wiki/Stats)
 * [Slayer](https://github.com/froggors/SkyBlock-main/wiki/Slayer)
-* [Collections](https://github.com/Exortions/SkyBlock/wiki/Collections)
+* [Collections](https://github.com/froggors/SkyBlock-main/wiki/Collections)
 * [Custom Mobs](https://github.com/Exortions/SkyBlock/wiki/Custom-Mobs)
 * [Private Islands](https://github.com/Exortions/SkyBlock/wiki/Private-Islands)
