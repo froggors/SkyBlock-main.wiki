@@ -4,5 +4,5 @@
 * [Stats](https://github.com/froggors/SkyBlock-main/wiki/Stats)
 * [Slayer](https://github.com/froggors/SkyBlock-main/wiki/Slayer)
 * [Collections](https://github.com/froggors/SkyBlock-main/wiki/Collections)
-* Custom Mobs
+* [Custom Mobs](https://github.com/froggors/SkyBlock-main/wiki/Custom-Mobs)
 * Private Islands
