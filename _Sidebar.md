@@ -2,7 +2,7 @@
 * [Commands](https://github.com/froggors/SkyBlock-main/wiki/Commands)
 * [Skills](https://github.com/froggors/SkyBlock-main/wiki/Skills)
 * [Stats](https://github.com/froggors/SkyBlock-main/wiki/Stats)
-* Slayer
+* [Slayer](https://github.com/froggors/SkyBlock-main/wiki/Slayer)
 * Collections
 * Custom Mobs
 * Private Islands
