@@ -9,7 +9,7 @@ Below is the link to the official Hypixel SkyBlock Wiki
 Here is the link to the SkyBlock Remake wiki pages:
 
 * [Commands](https://github.com/froggors/SkyBlock-main/wiki/Commands)
-* [Skills](https://github.com/Exortions/SkyBlock/wiki/Skills)
+* [Skills](https://github.com/froggors/SkyBlock-main/wiki/Skills)
 * [Stats](https://github.com/Exortions/SkyBlock/wiki/Stats)
 * [Slayer](https://github.com/Exortions/SkyBlock/wiki/Slayer)
 * [Collections](https://github.com/Exortions/SkyBlock/wiki/Collections)
