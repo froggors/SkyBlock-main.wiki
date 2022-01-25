@@ -14,4 +14,4 @@ Here is the link to the SkyBlock Remake wiki pages:
 * [Slayer](https://github.com/froggors/SkyBlock-main/wiki/Slayer)
 * [Collections](https://github.com/froggors/SkyBlock-main/wiki/Collections)
 * [Custom Mobs](https://github.com/froggors/SkyBlock-main/wiki/Custom-Mobs)
-* [Private Islands]https://github.com/froggors/SkyBlock-main/wiki/Private-Islands)
+* [Private Islands](https://github.com/froggors/SkyBlock-main/wiki/Private-Islands)
