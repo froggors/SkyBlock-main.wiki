@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img width="1000" height="400" src="https://github.com/froggors/SkyBlock-main/blob/main/logog%201.png">
+  <img width="500" height="200" src="https://github.com/froggors/SkyBlock-main/blob/main/logog%201.png">
 </p>
 
 Welcome to the SkyBlock-main wiki!
