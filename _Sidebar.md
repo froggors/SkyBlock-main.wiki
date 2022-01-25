@@ -6,3 +6,4 @@
 * [Collections](https://github.com/froggors/SkyBlock-main/wiki/Collections)
 * [Custom Mobs](https://github.com/froggors/SkyBlock-main/wiki/Custom-Mobs)
 * [Private Islands](https://github.com/froggors/SkyBlock-main/wiki/Private-Islands)
+* [Reforges](https://github.com/froggors/SkyBlock-main/wiki/Reforges)
