@@ -1,11 +1,16 @@
 
-Welcome to the SkyBlock-main wiki!
 
-Hypixel SkyBlock, a Minecraft game, is a very interesting new take on the Minecraft experience. With crazy new features, an economy (even a rip-off stock market), custom armor, weapons, abilities, bosses, and more! It's revolutionized the Minecraft experience, and is very fun to play around in. Me (Exortions), and a friend (OptimusChen) decided to create this Hypixel SkyBlock Remake as a fun side-project (Though, now it has become our main project). The goal of this project is to replicate the Hypixel SkyBlock experience as much as possible.
+<h1 align="center">Welcome to the SkyBlock-main wiki!</h1>
 
-Below is the link to the official Hypixel SkyBlock Wiki
+<p align="center">
+  <img width="750" height="300" src="https://github.com/froggors/SkyBlock-main/blob/main/logog%201.png">
+</p>
 
-[Link](https://hypixel-skyblock.fandom.com/wiki/Hypixel_SkyBlock_Wiki)
+<p align="center">Hypixel SkyBlock, a Minecraft game, is a very interesting new take on the Minecraft experience. With crazy new features, an economy (even a rip-off stock market), custom armor, weapons, abilities, bosses, and more! It's revolutionized the Minecraft experience, and is very fun to play around in. Me (Exortions), and a friend (OptimusChen) decided to create this Hypixel SkyBlock Remake as a fun side-project (Though, now it has become our main project). The goal of this project is to replicate the Hypixel SkyBlock experience as much as possible.</p>
+
+<p align="center">Below is the link to the official Hypixel SkyBlock Wiki</p>
+
+<p align="center"><a href="https://hypixel-skyblock.fandom.com/wiki/Hypixel_SkyBlock_Wiki">Wiki</a></p>
 
 Here is the link to the SkyBlock Remake wiki pages:
 
