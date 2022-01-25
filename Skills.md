@@ -8,7 +8,7 @@ The maximum level of each skill is 60 for Farming, Mining, Enchanting and Combat
 
 ## Admin Commands
 
-* /skill
+* /skill - Sets your skill to an integer.
 
 ## Skill Averages
 
