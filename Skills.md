@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="750" height="300" src="https://github.com/froggors/SkyBlock-main/blob/main/Skills%20logo.png">
+</p>
+
 There are twelve Skills in Hypixel SkyBlock, which are automatically leveled up based on the actions performedby a player.
 
 In order to gain XP for a specific Skill, players need to perform tasks corresponding to a Skill. For example, to level up Mining, the player would need to mine blocks. Players can also level up their Skills by collecting resources from their Minions for a reduced amount of XP.
