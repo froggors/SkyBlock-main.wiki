@@ -1,4 +1,8 @@
-Slayer Quests are started by talking to Maddox the Slayer (Coming Soon) underneath the Tavern or talking to him using the Maddox Batphone unlocked at Wolf Slayer LVL 3. Boss quests require Coins to start depending on the tier of the boss. Once a quest is started, the corresponding mobs must be slain to summon the boss. (Rewards coming soon!)
+<p align="center">Slayer Quests are started by talking to Maddox the Slayer (Coming Soon) underneath the Tavern or talking to him using the Maddox Batphone unlocked at Wolf Slayer LVL 3. Boss quests require Coins to start depending on the tier of the boss. Once a quest is started, the corresponding mobs must be slain to summon the boss. (Rewards coming soon!)</p>
+
+<p align="center">
+  <img width="750" height="300" src="https://github.com/froggors/SkyBlock-main/blob/main/Slayer%20logo.png">
+</p>
 
 Each successful quest completion awards Slayer XP which increases the player's slayer level for that boss.
 
