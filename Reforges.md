@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="750" height="300" src="https://github.com/froggors/SkyBlock-main/blob/main/Reforges%20logo.png">
+</p>
+
 | Reforge Name | ❤ Hp | ❈ Def | ❁ Str | ✦ Speed | ☣ Cc | ☠ Cd | ✎ Mana | ⚔ AtkSpeed | ∞ SeaCC |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | Gentle | 0   | 0   | 20  | 0   | 0   | 0   | 0   | 30  | 0   |
