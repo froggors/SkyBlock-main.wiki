@@ -1,6 +1,11 @@
 # Commands
 
-Here is a list of all of the commands in the Hypixel SkyBlock Remake, their usage, and their descriptions.
+<p align="center">Here is a list of all of the commands in the Hypixel SkyBlock Remake, their usage, and their descriptions.</p>
+
+<p align="center">
+  <img width="750" height="300" src="https://github.com/froggors/SkyBlock-main/blob/main/commands%20logo.png">
+</p>
+
 
 * /sbmenu - Opens the SkyBlock Main Menu.
 * /spawncm - Spawns a custom mob. Aliases: spawnmob, spawncustommob
