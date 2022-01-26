@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="750" height="300" src="https://github.com/froggors/SkyBlock-main/blob/main/Custom%20mobs%20logo.png">
+</p>
+
 Collections are a way of unlocking new crafting recipes, item Trades, or receiving rewards for collecting a certain item (such as skill XP). Most vanilla items have their own collection; the more of that item the player collects, the further the player will progress in its collection. The further the player is in a collection, the more levels that will be reached, unlocking more recipes and rewards. Note that items bought from the Bazaar or Auction House and items dropped or placed by players, do not count; however, items collected from Minions do.
 
 There are boss collections (Coming Soon), which increase by killing the respective bosses. Every collection gives the player an item related to the boss or an item dropped by the boss (e.g. Bonzo Staff, which is dropped by Bonzo (Coming Soon), can be obtained through the Bonzo Collection for free after killing Bonzo 150 times)
